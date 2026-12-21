@@ -5,30 +5,30 @@ QUALITATIVE_DATA = {
     "VRTX": {
         "business_summary": {
             "paragraphs": [
-                "Vertex Pharmaceuticals holds a near-monopoly in cystic fibrosis (CF) treatment "
-                "through its CFTR modulator drugs, Trikafta and the newer once-daily Alyftrek "
-                "(approved December 2024). These drugs cover about 90% of eligible CF patients "
-                "globally. Fiscal year 2025 revenue reached $12.0 billion at a 33% net margin, and "
-                "the company holds $12.3 billion in net cash with effectively no debt, making it "
-                "one of the strongest balance sheets in large-cap biotech.",
-                "Vertex is using its CF cash flow to fund three new treatment areas at once. In "
-                "pain, Journavx was approved by the FDA in January 2025 as the first non-opioid "
-                "pill for acute pain. In kidney disease, povetacicept has an application filed with "
-                "the FDA as of Q1 2026 and has been granted Breakthrough Therapy status for a "
-                "condition called IgA nephropathy. In blood disorders, Casgevy is a gene-editing "
-                "therapy, using CRISPR technology, approved in 2023 for sickle cell disease and "
-                "beta-thalassemia. Management is trying to repeat the CF playbook in each new area: "
-                "strong science, careful clinical execution, and premium pricing that comes with "
-                "limited competition.",
-                "The key question for investors is whether Vertex's edge in CF treatment carries "
-                "over to these new disease areas. Journavx and povetacicept rely on similar types "
-                "of drug science that Vertex already knows well. Casgevy and the company's stem "
-                "cell program for type 1 diabetes are a bigger stretch, since they use technology "
-                "Vertex has not worked with as extensively. Casgevy's slow sales ramp so far is an "
-                "early sign that these newer bets may face challenges the company cannot fully "
-                "control.",
+                "Vertex Pharmaceuticals holds a near-monopoly in cystic fibrosis (CF) "
+                "treatment through its CFTR modulator drugs, Trikafta and the newer once-daily "
+                "Alyftrek (approved December 2024). The company says its CF medicines can "
+                "treat about 95% of people with CF in its core markets. Fiscal year 2025 "
+                "revenue reached $12.0 billion at a 33% net margin, In September 2026 Vertex "
+                "bought Crinetics Pharmaceuticals for about $10 billion, adding hormone "
+                "disease drugs. To help pay for it, the company borrowed $4.5 billion. It held "
+                "$9.8 billion in cash and investments on September 30, 2026, down from $12.3 "
+                "billion at the end of 2025.",
+                "Vertex is using its CF cash flow to build new businesses. In the third "
+                "quarter of 2026, Casgevy, a gene editing therapy for sickle cell disease and "
+                "beta thalassemia, brought in $99 million. Journavx, a non-opioid pill for "
+                "acute pain, brought in $58 million. Palsonify, a once daily pill from the "
+                "Crinetics deal for acromegaly (a disorder of excess growth hormone), brought "
+                "in $10 million in its first month under Vertex. Povetacicept, a drug for a "
+                "kidney disease called IgA nephropathy, is still waiting for a decision from "
+                "the FDA (the US drug regulator).",
+                "The key question for investors is whether Vertex's edge in CF treatment "
+                "carries over to these new disease areas. CF still supplies the large majority "
+                "of sales. The newer products are growing quickly from a small base, and the "
+                "company now has to prove that the money spent on Crinetics and on new "
+                "launches earns a good return.",
             ],
-            "source": "Research · July 2026",
+            "source": "Research · December 2026",
         },
         "moat": {
             "type": "Intangible Assets + Efficient Scale",
@@ -62,13 +62,14 @@ QUALITATIVE_DATA = {
                 {
                     "title": "The new franchises are still unproven commercially",
                     "description": (
-                        "Journavx, Casgevy, and povetacicept are all early in their commercial "
-                        "lives, and povetacicept's approval was still pending as of Q1 2026. Each "
-                        "depends on physicians prescribing it, insurers agreeing to cover it, and "
-                        "in povetacicept's case, regulators approving it, none of which Vertex "
-                        "fully controls. Casgevy's slow sales ramp since its 2023 approval is a "
-                        "real example of how a scientifically strong drug can still be commercially "
-                        "slow."
+                        "Journavx, Casgevy, and Palsonify are early in their "
+                        "commercial lives, and povetacicept is not yet approved. In "
+                        "November 2026 Vertex said the FDA would take up to three "
+                        "more months, until February 28, 2027 at the latest, after "
+                        "the agency asked for more information late in its review. "
+                        "Each new product depends on doctors prescribing it and "
+                        "insurers paying for it, which Vertex does not fully "
+                        "control."
                     ),
                 },
                 {
@@ -82,8 +83,19 @@ QUALITATIVE_DATA = {
                         "control how those policies develop."
                     ),
                 },
+                {
+                    "title": "Paying off the Crinetics purchase",
+                    "description": (
+                        "Vertex spent about $9 billion, after counting the cash "
+                        "Crinetics held, and borrowed $4.5 billion to do it. The "
+                        "company expects the deal to add to its adjusted operating "
+                        "profit only from 2029. If Palsonify or the drugs still in "
+                        "trials disappoint, shareholders will have paid for growth "
+                        "that does not arrive."
+                    ),
+                },
             ],
-            "source": "Research · July 2026",
+            "source": "Research · December 2026",
         },
         "csuite": [
             {
@@ -93,26 +105,27 @@ QUALITATIVE_DATA = {
                 "strengths": [
                     "Trained as a nephrologist (kidney specialist), directly relevant to the "
                     "povetacicept kidney disease program",
-                    "Personally bought 10,000 shares at about $390 in August 2025, a meaningful "
-                    "signal of insider confidence",
+                    "Personally bought 10,000 shares at about $390 in August 2025, a "
+                    "meaningful signal of insider confidence",
                     "92.4% of her compensation is tied to stock performance",
-                    "Ended the VX-264 type 1 diabetes device program in 2025 when the data was not "
-                    "compelling, showing discipline rather than sticking with a program for its "
-                    "own sake",
+                    "Ended the VX-264 type 1 diabetes device program in 2025 when the data was "
+                    "not compelling, showing discipline rather than sticking with a program "
+                    "for its own sake",
+                    "Received a special share award in December 2026 that pays out only if "
+                    "long term goals are met, including more revenue from medicines outside CF",
                 ],
                 "watch": [
                     "As a trained nephrologist who championed the $4.6 billion Alpine acquisition "
                     "that brought in povetacicept, she has a personal connection to the kidney "
                     "disease program. That could bias capital allocation decisions if commercial "
                     "signals turn negative",
-                    "She is managing three commercial launches at once (Journavx, Casgevy, and "
-                    "Alyftrek), four late-stage trials, and two C-suite leadership transitions at "
-                    "the same time",
+                    "She is managing several product launches, a large acquisition, and a "
+                    "chief financial officer handover at the same time",
                 ],
             },
             {
                 "name": "Charlie Wagner",
-                "role": "CFO + COO (dual role)",
+                "role": "COO, and CFO until January 2027",
                 "tenure": "CFO since 2019, added COO mid-2025",
                 "strengths": [
                     "Guided revenue growth from $3B to $13B since joining",
@@ -120,14 +133,28 @@ QUALITATIVE_DATA = {
                     "Describes himself as energized by complexity and operational challenges",
                 ],
                 "watch": [
-                    "Now holds both the CFO and COO roles at the company's most operationally "
-                    "complex moment, which raises bandwidth concerns",
-                    "At most large pharma companies, these are two separate jobs for a reason",
+                    "Hands the chief financial officer job to Jonathan Poole on January 1, "
+                    "2027 and stays on as chief operating officer",
+                ],
+            },
+            {
+                "name": "Jonathan Poole",
+                "role": "Incoming CFO (effective January 1, 2027)",
+                "tenure": "SVP Finance at Vertex since March 2020",
+                "strengths": [
+                    "Was previously chief financial officer of two smaller biotech companies, "
+                    "Evelo Biosciences and Genocea Biosciences",
+                    "Has worked inside Vertex finance for more than six years, which lowers "
+                    "handover risk",
+                ],
+                "watch": [
+                    "Takes over just as the company is absorbing Crinetics and repaying new "
+                    "debt",
                 ],
             },
             {
                 "name": "Mark Bunnage",
-                "role": "CSO (incoming, effective Feb 2026)",
+                "role": "Chief Scientific Officer (since February 2026)",
                 "tenure": "SVP Global Research since 2016",
                 "strengths": [
                     "A 10-year Vertex insider deeply embedded in the company's clinical research "
@@ -148,105 +175,82 @@ QUALITATIVE_DATA = {
         ],
         "earnings": [
             {
-                "period": "Q1 2026",
-                "date": "April 2026",
+                "period": "Q3 2026",
+                "date": "November 2026",
                 "summary": (
-                    "CEO Kewalramani highlighted continued strength in the CF franchise, with "
-                    "Alyftrek adoption ramping faster than expected. The rolling application for "
-                    "povetacicept remains on track, and management expressed high confidence in "
-                    "FDA approval by Q4 2026. Journavx prescription volume tripled compared to the "
-                    "2025 pace, though insurance coverage is still expanding and remains the main "
-                    "factor limiting sales growth. The leadership transition from Altshuler to "
-                    "Bunnage in the chief scientific officer role is described as proceeding "
-                    "smoothly, though analysts pressed management on the risk to pipeline "
-                    "continuity."
+                    "Revenue rose 12% from a year earlier to $3.44 billion, driven "
+                    "mainly by CF drugs. Reported net income fell to $654 million from "
+                    "$1.1 billion because of costs tied to buying Crinetics. Vertex "
+                    "raised its 2026 revenue forecast and also raised its forecast for "
+                    "research and sales spending, mostly to run and absorb Crinetics. "
+                    "After this report, the FDA pushed back its povetacicept decision "
+                    "to no later than February 28, 2027."
                 ),
                 "key_quotes": [
                     {
                         "quote": (
-                            "Alyftrek is converting faster than we modeled. The once-daily "
-                            "profile is resonating with both patients and physicians."
-                        ),
-                        "speaker": "Reshma Kewalramani",
-                        "role": "CEO",
-                    },
-                    {
-                        "quote": (
-                            "The rolling BLA for povetacicept is on track. We remain highly "
-                            "confident in the strength of the RAINIER data and the pathway to "
-                            "approval."
+                            "Vertex delivered excellent third quarter results marked by "
+                            "strong revenue growth across the increasingly diversified "
+                            "portfolio, continued advancement of the R&D pipeline, and "
+                            "the successful close of the Crinetics Pharmaceuticals "
+                            "acquisition"
                         ),
                         "speaker": "Reshma Kewalramani",
                         "role": "CEO",
                     },
                 ],
                 "guidance": {
-                    "revenue": "$12.95 to $13.1 billion",
-                    "growth": "About 8 to 9% year over year",
-                    "margin": "Non-GAAP operating margin about 43 to 44%",
+                    "revenue": "$13.15 to $13.25 billion for 2026",
+                    "growth": "About 10% year over year",
+                    "margin": (
+                        "No operating margin forecast given. Adjusted research and sales "
+                        "spending about $6.0 billion"
+                    ),
                 },
                 "risks_flagged": [
-                    "Insurance coverage for Journavx is still expanding, and that remains the "
-                    "main factor limiting sales growth",
-                    "Analysts flagged continuity risk from the chief scientific officer "
-                    "transition",
-                    "Two-year kidney function data needed to confirm povetacicept's results is "
-                    "still pending",
+                    "Higher interest costs and lower interest income after the Crinetics "
+                    "purchase",
+                    "Spending is rising to build the kidney drug business before povetacicept "
+                    "is approved",
+                    "The FDA extended its povetacicept review (announced November 25, 2026)",
                 ],
-                "source_url": "https://investors.vrtx.com",
-                "source_label": "Vertex Investor Relations · Q1 2026",
+                "source_url": (
+                    "https://www.sec.gov/Archives/edgar/data/875320/000087532026000287/ex-991_q32026.htm"
+                ),
+                "source_label": "Vertex Q3 2026 earnings release (SEC)",
             }
         ],
     },
     "AVGO": {
         "business_summary": {
             "paragraphs": [
-                "Broadcom runs two business segments with different but complementary strengths. "
-                "Semiconductor Solutions, about 61% of fiscal 2025 revenue, designs custom AI "
-                "chips in close partnership with Google, Meta, and Apple. It also dominates the "
-                "networking chips that connect AI data center hardware together, through its "
-                "Tomahawk and Jericho product lines. Infrastructure Software, about 39% of "
-                "revenue, includes VMware, a virtualization platform used by enterprise IT "
-                "departments (acquired in November 2023 for $69 billion), and CA Technologies "
-                "mainframe software. Both software businesses benefit from customers who find it "
-                "costly and disruptive to switch providers.",
-                "Fiscal 2025 results: revenue of $63.9 billion, free cash flow of $26.9 billion, "
-                "and EBITDA margins above 65%. AI chip revenue reached about $20 billion in fiscal "
-                "2025, growing more than 100% year over year, driven by rising demand from large "
-                "cloud computing customers. Management has guided to a fiscal 2027 AI market "
-                "opportunity of $60 to 90 billion from just five large customers, three existing "
-                "and two new ones starting in fiscal 2026. Guidance for Q1 fiscal 2026 AI chip "
-                "revenue of $8.2 billion represents roughly 100% year over year growth continuing.",
-                "The balance sheet is worth a closer look, mainly because of what the VMware deal "
-                "added to it. Goodwill, the amount paid above the tangible value of acquired "
-                "companies, stood at $97.8 billion at the end of fiscal 2025, mostly from the "
-                "VMware and CA Technologies deals. That goodwill is only worth what the company "
-                "says it is worth if VMware and CA keep generating the cash flow that justified "
-                "the price paid, and a future write-down would hit reported earnings even though "
-                "no cash would actually leave the business. Stock based compensation has also "
-                "grown quickly, from $2.2 billion in fiscal 2023 to $7.6 billion in fiscal 2025. "
-                "Most of that increase is retention grants, new stock awards given to key VMware "
-                "employees to keep them from leaving during the integration, a standard practice "
-                "in large acquisitions. It is a real cost that dilutes existing shareholders over "
-                "time, even though no cash changes hands. Long-term debt was about $62 billion at "
-                "the end of fiscal 2025, taken on to fund the VMware deal, with annual interest "
-                "expense of roughly $3 billion coming out of free cash flow before any of it can "
-                "go toward dividends, buybacks, or further acquisitions. That said, the company is "
-                "not stretched thin day to day: it held $19.6 billion in cash as of its most recent "
-                "quarter, plus a $7.5 billion revolving credit facility that was entirely undrawn "
-                "as of fiscal 2025 year end, giving it a real cushion on top of its $26.9 billion "
-                "in annual free cash flow.",
-                "The core debate for investors: Broadcom's chip business has a genuine structural "
-                "advantage because designing custom chips with a customer creates deep, sticky "
-                "partnerships that are hard to displace. The software business has similarly "
-                "strong customer lock-in, but it also carries real regulatory risk from the EU and "
-                "litigation from enterprise customers over VMware's pricing changes. The stock "
-                "trades at 19.8 times forward earnings versus a semiconductor sector median of "
-                "36.3 times. That discount reflects two specific investor concerns: possible EU "
-                "regulatory action on VMware, and the unresolved question of who succeeds CEO "
-                "Hock Tan, who is over 73.",
+                "Broadcom runs two business segments. Semiconductor Solutions, about 70% of "
+                "fiscal 2026 revenue, designs custom AI chips and the networking chips that "
+                "connect AI data center hardware. In 2026 it signed or expanded long term "
+                "agreements with Google and Apple that run through 2031. Infrastructure "
+                "Software, about 30% of revenue, includes VMware, software that lets one "
+                "physical server act as many (bought in November 2023 for $69 billion), and CA "
+                "Technologies mainframe software.",
+                "Fiscal 2026, which ended November 1, 2026, brought revenue of $106.5 billion, "
+                "up 67%, and free cash flow (cash left after capital spending) of $45.3 "
+                "billion. In the fourth quarter alone, AI chip revenue was $22.3 billion, up "
+                "245% from a year earlier. Management expects $38.7 billion of total revenue "
+                "in the first quarter of fiscal 2027, double the year before, including $26.0 "
+                "billion from AI chips.",
+                "The balance sheet now carries a new kind of exposure. Broadcom owed $58.8 "
+                "billion in debt and held $28.6 billion in cash at the end of fiscal 2026. It "
+                "has also promised to cover part of certain customer lease payments on AI "
+                "equipment if the customer cannot pay. These promises are capped at $43 "
+                "billion and $29 billion, and only $1.5 billion of possible payment had taken "
+                "effect by year end because most equipment was not yet deployed. It also "
+                "agreed to lend a customer up to $15.7 billion to buy its AI equipment.",
+                "The core debate for investors: growth is extremely fast, but it leans on a "
+                "small number of very large buyers. Broadcom's top five end customers were "
+                "about half of fiscal 2026 revenue, and it is now helping some buyers finance "
+                "their purchases. The other open question is who eventually succeeds CEO Hock "
+                "Tan.",
             ],
-            "source": "Research · July 2026",
+            "source": "Research · December 2026",
         },
         "moat": {
             "type": "Switching Costs (dual: semiconductor + software)",
@@ -267,58 +271,46 @@ QUALITATIVE_DATA = {
         "risks": {
             "items": [
                 {
-                    "title": "The rollup strategy runs on debt",
+                    "title": "Broadcom is helping customers pay for its products",
                     "description": (
-                        "Broadcom has built itself into a $1.5 trillion company largely by "
-                        "borrowing to fund acquisitions, most recently the $69 billion VMware "
-                        "deal. Total indebtedness stood at $67.1 billion at the end of fiscal "
-                        "2025. That debt has funded real, cash-generating businesses so far, but "
-                        "it also means Broadcom carries meaningfully more leverage than most "
-                        "large-cap tech peers. A misjudged future acquisition, a sustained rise in "
-                        "interest rates, or a slowdown in the cash flow the debt was supposed to "
-                        "be serviced by would all be harder to absorb than they would be for a "
-                        "company with a cleaner balance sheet."
+                        "Broadcom guarantees lenders part of the lease payments on "
+                        "some AI equipment built around its chips. The two "
+                        "arrangements are capped at $43 billion and $29 billion. It "
+                        "has also committed to lend one customer up to $15.7 "
+                        "billion. If AI demand slows or a large customer cannot "
+                        "pay, Broadcom could lose future sales and owe money on "
+                        "past ones at the same time. The company says it believes "
+                        "the chance of having to pay is low."
                     ),
                 },
                 {
                     "title": "AI customers could bring chip design in-house",
                     "description": (
-                        "Broadcom's own 2025 annual report discloses that aggregate sales to its "
-                        "top five end customers, through all channels, accounted for approximately "
-                        "40% of net revenue, and that one customer alone, a distributor, accounted "
-                        "for 32%. Several of Broadcom's largest AI chip customers are the same "
-                        "hyperscalers, Google, Meta, and others, that have both the engineering "
-                        "talent and the balance sheets to design more of their own AI silicon "
-                        "in-house over time. Broadcom explicitly lists customers' internal chip "
-                        "development as a risk factor in its own filings. Given how concentrated "
-                        "revenue already is among a handful of these customers, even one of them "
-                        "materially reducing its purchases in favor of in-house chips would be a "
-                        "significant hit to Broadcom's revenue, not a marginal one."
+                        "Broadcom's 2026 annual report says its top five end "
+                        "customers, through all channels, made up approximately 50% "
+                        "of revenue, up from 40% a year earlier. One distributor "
+                        "alone accounted for 49%. Large AI chip buyers have the "
+                        "money and engineering talent to design more of their own "
+                        "chips or to use other suppliers. Losing even one of them, "
+                        "or a sharp cut in their spending, would hit Broadcom hard."
                     ),
                 },
                 {
                     "title": "Manufacturing depends on a concentrated, fragile supply chain",
                     "description": (
-                        "Broadcom does not own the fabs that make its chips. About 95% of the "
-                        "wafers made by its contract manufacturers in fiscal 2025 came from a "
-                        "single company, TSMC, which also makes chips for Broadcom's competitors "
-                        "and could choose, or be required, to prioritize their capacity over "
-                        "Broadcom's. On top of that, Broadcom bought roughly two thirds of its raw "
-                        "manufacturing materials, things like specialized wafers, precious metals, "
-                        "and chemicals, from just five suppliers in fiscal 2025, some of them the "
-                        "only available source for that material. Broadcom does not generally sign "
-                        "long-term contracts with these suppliers, buying instead on a "
-                        "purchase-order basis, so pricing and availability can shift with little "
-                        "warning. Layered on top of that is geopolitical exposure: 17% of "
-                        "Broadcom's fiscal 2025 net revenue came from shipments to China, a region "
-                        "where trade policy and export controls remain unsettled. Any disruption "
-                        "across this chain, whether from TSMC allocating capacity elsewhere, a "
-                        "single-source supplier running short, or new China trade restrictions, "
-                        "could raise Broadcom's costs or limit how much it can actually ship."
+                        "Broadcom does not own the factories that make most of its "
+                        "chips. Its 2026 annual report says the vast majority of "
+                        "its wafers (the silicon discs chips are cut from) were "
+                        "produced by TSMC, which also serves competitors. Broadcom "
+                        "also bought more than three quarters of its manufacturing "
+                        "materials from five suppliers, some of them the only "
+                        "source, and it generally has no long term contracts with "
+                        "them. A shortage, a price increase, or new trade "
+                        "restrictions could raise costs or limit shipments."
                     ),
                 },
             ],
-            "source": "Research · July 2026",
+            "source": "Research · December 2026",
         },
         "csuite": [
             {
@@ -355,70 +347,67 @@ QUALITATIVE_DATA = {
                 ],
             },
             {
-                "name": "Kirsten Spears",
+                "name": "Amie Thuener",
                 "role": "CFO",
-                "tenure": "Since 2016",
+                "tenure": "Since June 2026",
                 "strengths": [
-                    "Communicates consistently and clearly about free cash flow",
-                    "Strong operational execution across several large acquisitions, including "
-                    "the VMware integration",
-                    "Has a clear and disciplined track record on guidance",
+                    "Was chief accounting officer at Alphabet, Google's parent company, from "
+                    "2018",
+                    "Spent 1996 to 2012 at the accounting firm PricewaterhouseCoopers",
                 ],
                 "watch": [
-                    "Has a lower public profile than Tan outside of financial reporting, so her "
-                    "strategic vision is less visible"
+                    "New to the role after Kirsten Spears retired in June 2026, during very "
+                    "rapid growth and new customer financing arrangements",
+                    "Joined from Alphabet, the parent of Google, which is one of Broadcom's "
+                    "major customers",
                 ],
             },
         ],
         "earnings": [
             {
-                "period": "Q3 FY2025",
-                "date": "September 2025",
+                "period": "Q4 FY2026",
+                "date": "December 2026",
                 "summary": (
-                    "Record quarterly revenue was driven by continued acceleration in AI chip "
-                    "demand and progress integrating VMware. CEO Tan guided Q4 AI chip revenue to "
-                    "$6.2 billion, marking eleven consecutive quarters of AI revenue growth. "
-                    "VMware software revenue growth is accelerating as enterprise customers move "
-                    "to subscription bundles. EBITDA margins continue to expand to new records. "
-                    "Analysts pressed management on EU regulatory risk around VMware. Management "
-                    "pointed to 87% of its top 10,000 customers signing up for the new bundles as "
-                    "evidence that the pricing model is holding up."
+                    "Revenue nearly doubled from a year earlier to $35.4 billion, and "
+                    "AI chip revenue rose 245% to $22.3 billion. Software revenue grew "
+                    "28% to $8.9 billion. The quarterly dividend rose 11% to $0.72 per "
+                    "share and the board approved up to $20 billion of share buybacks "
+                    "through 2027. Management expects revenue to double again from a "
+                    "year earlier in the next quarter."
                 ),
                 "key_quotes": [
                     {
                         "quote": (
-                            "Q3 AI revenue growth accelerated to 63% year-over-year to $5.2 "
-                            "billion. We expect growth in AI semiconductor revenue to accelerate "
-                            "to $6.2 billion in Q4, delivering eleven consecutive quarters of "
-                            "growth."
+                            "The fundamentals of our AI business continue to be strong. "
+                            "In Q4, AI semiconductor revenue of $22.3 billion increased "
+                            "245% year-over-year"
                         ),
                         "speaker": "Hock Tan",
                         "role": "CEO",
                     },
                     {
                         "quote": (
-                            "Consolidated revenue grew 22% year-over-year to a record $16.0 "
-                            "billion."
+                            "The robust growth continues in Q1 2027, and we expect AI "
+                            "semiconductor revenue of $26.0 billion."
                         ),
                         "speaker": "Hock Tan",
                         "role": "CEO",
                     },
                 ],
                 "guidance": {
-                    "revenue": "$19.1 billion for Q1 fiscal 2026",
-                    "growth": "About 22% year over year, consolidated",
-                    "margin": "67% adjusted EBITDA margin guided for Q1 fiscal 2026",
+                    "revenue": "About $38.7 billion for Q1 fiscal 2027",
+                    "growth": "About 100% year over year",
+                    "margin": "Adjusted operating margin about 66%",
                 },
                 "risks_flagged": [
-                    "Possible EU regulatory action on VMware pricing, including inquiry risk "
-                    "from the European Commission",
-                    "Third-party analysts have flagged the risk that AI capital spending by "
-                    "customers could peak in the second half of 2026",
-                    "AI chip revenue is concentrated among a small number of large cloud "
-                    "computing customers",
+                    "Revenue depends heavily on a few very large customers",
+                    "Guarantees and loans tied to customers' AI equipment purchases",
+                    "Reliance on a small number of chip factories and material suppliers",
                 ],
-                "source_url": "https://investors.broadcom.com",
-                "source_label": "Broadcom Investor Relations · Q3 FY2025",
+                "source_url": (
+                    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm"
+                ),
+                "source_label": "Broadcom Q4 FY2026 earnings release (SEC)",
             }
         ],
     },
@@ -433,24 +422,20 @@ QUALITATIVE_DATA = {
                 "gross margin in a way that actually strengthens the moat, because it makes "
                 "Costco's value proposition impossible for traditional retailers to match without "
                 "hurting their own profits.",
-                "The membership fee is the financial engine of the business. Annual membership "
-                "fees, $5.32 billion in fiscal 2025, flow almost entirely to the bottom line and "
-                "represent about 50% of total operating income despite being less than 2% of "
-                "total revenue. The 89.8% renewal rate is not just a satisfaction metric. It "
-                "reflects real switching costs built into the membership relationship. Fiscal "
-                "2025 total revenue reached $280.4 billion, a 10-year revenue growth rate of "
-                "about 9.2% per year. The September 2024 membership fee increase, from $60 to $65 "
-                "for standard members and $110 to $130 for executive members, was absorbed with "
-                "minimal member loss.",
-                "Fiscal 2026 headwinds are real but manageable given Costco's cost structure. "
-                "Tariff uncertainty is being addressed through Kirkland Signature expansion and "
-                "diversifying suppliers across more countries. Wage pressure, with the top pay "
-                "scale now at $31.90 per hour, flows through operating expenses but is partly "
-                "offset by the efficiency of the warehouse format. Internationally, 35 new "
-                "warehouses are planned for fiscal 2026, and e-commerce sales grew 22.6% in Q2 "
-                "fiscal 2026.",
+                "The membership fee is the financial engine of the business. Membership fees "
+                "were $5.91 billion in fiscal 2026, which ended August 30, 2026. That is about "
+                "half of operating income even though it is less than 2% of total revenue. In "
+                "the first quarter of fiscal 2027 the worldwide renewal rate was 90.0% and "
+                "there were 84.6 million paid memberships. Fiscal 2026 total revenue reached "
+                "$303.2 billion, up about 10%.",
+                "Recent sales have been strong. In the first quarter of fiscal 2027, "
+                "comparable sales (sales at warehouses open at least a year, plus online) rose "
+                "11.0%, or 7.7% without the effect of gasoline prices and currency swings. "
+                "Costco expects to end fiscal 2027 with 967 warehouses, up from 939. In "
+                "December 2026 it paid a special dividend of $30 per share, about $13.3 "
+                "billion in total.",
             ],
-            "source": "Research · July 2026",
+            "source": "Research · December 2026",
         },
         "moat": {
             "type": "Cost Advantage + Switching Costs",
@@ -472,37 +457,42 @@ QUALITATIVE_DATA = {
                 {
                     "title": "Operating margins leave almost no room for error",
                     "description": (
-                        "Costco runs on an operating margin of roughly 3.5 to 3.7%, deliberately "
-                        "thin because the strategy is to pass savings to members rather than "
-                        "maximize retail markup. That is a strength when things go right, but it "
-                        "also means there is very little buffer. A cost increase Costco cannot "
-                        "pass through to members or offset with scale, whether from tariffs, wages, "
-                        "or freight, falls almost straight through to profit."
+                        "Costco runs on an operating margin of just under 4%, "
+                        "deliberately thin because the strategy is to pass savings "
+                        "to members rather than maximize retail markup. That is a "
+                        "strength when things go right, but it also means there is "
+                        "very little buffer. A cost increase Costco cannot pass "
+                        "through to members or offset with scale, whether from "
+                        "tariffs, wages, or freight, falls almost straight through "
+                        "to profit."
                     ),
                 },
                 {
                     "title": "The business depends on members renewing",
                     "description": (
-                        "Membership fees are less than 2% of revenue but represent about half of "
-                        "total operating income. The entire model depends on keeping the renewal "
-                        "rate near its current 89.8%. A meaningful drop in renewals, or member "
-                        "pushback the next time fees are raised, would hurt profitability far more "
-                        "than the equivalent drop in warehouse sales would."
+                        "Membership fees are less than 2% of revenue but represent "
+                        "about half of total operating income. The entire model "
+                        "depends on keeping the renewal rate near its current "
+                        "90.0%. A meaningful drop in renewals, or member pushback "
+                        "the next time fees are raised, would hurt profitability "
+                        "far more than the equivalent drop in warehouse sales would."
                     ),
                 },
                 {
                     "title": "Tariffs and import exposure",
                     "description": (
-                        "A meaningful share of Costco's merchandise, including much of the "
-                        "Kirkland Signature private label, is imported or built from imported "
-                        "components. New or higher tariffs raise Costco's costs faster than it can "
-                        "renegotiate with suppliers or shift sourcing to other countries, and "
-                        "management has said the eventual size of the fiscal 2026 tariff impact is "
-                        "still unclear."
+                        "A meaningful share of Costco's merchandise is imported or "
+                        "uses imported parts, so changes in tariffs can raise "
+                        "costs. In the first quarter of fiscal 2027 Costco received "
+                        "$305 million of refunds after the Supreme Court struck "
+                        "down certain tariffs, and it is using most of that money "
+                        "to lower prices. It expects that to hurt results somewhat "
+                        "in the second quarter. The company also faces class action "
+                        "lawsuits from shoppers seeking a share of the refunds."
                     ),
                 },
             ],
-            "source": "Research · July 2026",
+            "source": "Research · December 2026",
         },
         "csuite": [
             {
@@ -546,52 +536,33 @@ QUALITATIVE_DATA = {
         ],
         "earnings": [
             {
-                "period": "Q3 FY2026",
-                "date": "June 2026",
+                "period": "Q1 FY2027",
+                "date": "December 2026",
                 "summary": (
-                    "CEO Vachris highlighted tariff headwinds being actively managed through "
-                    "Kirkland Signature expansion, with more than 30 new items added in Q4, and "
-                    "supplier diversification across more countries. The membership renewal rate "
-                    "held steady at 89.8%, even after the September 2024 fee increase fully "
-                    "cycled through. E-commerce sales grew 22.6% in Q2, accelerating from prior "
-                    "quarters. Wage costs, with the top pay scale raised to $31.90 per hour, were "
-                    "explicitly flagged as an ongoing expense pressure. International expansion "
-                    "remains on track, with 35 new warehouses planned for the full fiscal year."
+                    "Net sales rose 12.7% from a year earlier to $74.36 billion, helped "
+                    "partly by higher gasoline prices. Net income rose to $2.51 "
+                    "billion, or $5.66 per share. About $0.73 per share came from tax "
+                    "benefits and tariff refunds; without the special items in both "
+                    "years, profit grew 13.5%. Digitally enabled sales rose 19.6%. "
+                    "Costco releases no written CEO quotes with these results."
                 ),
-                "key_quotes": [
-                    {
-                        "quote": (
-                            "Our members continue to show remarkable loyalty. The renewal rate "
-                            "holding at 89.8% after the fee increase tells you everything about "
-                            "the value proposition we deliver."
-                        ),
-                        "speaker": "Ron Vachris",
-                        "role": "CEO",
-                    },
-                    {
-                        "quote": (
-                            "The future impact of tariffs remains extremely fluid. What I can "
-                            "tell you is that our buying team and Kirkland Signature capabilities "
-                            "give us tools most retailers simply do not have."
-                        ),
-                        "speaker": "Ron Vachris",
-                        "role": "CEO",
-                    },
-                ],
+                "key_quotes": [],
                 "guidance": {
-                    "revenue": "$295 to $305 billion estimated for fiscal 2026",
-                    "growth": "About 7 to 8% year over year",
-                    "margin": "Operating margin of about 3.5 to 3.7%",
+                    "revenue": "Costco does not give a sales forecast",
+                    "growth": "967 warehouses expected by the end of fiscal 2027",
+                    "margin": "Costco does not give a margin forecast",
                 },
                 "risks_flagged": [
-                    "The impact of tariffs on merchandise costs remains fluid and difficult to "
-                    "quantify precisely",
-                    "Wage inflation, with the top pay scale at $31.90 per hour, is an ongoing "
-                    "expense pressure",
-                    "CFO Millerchip flagged energy cost risk tied to conflict in the Middle East",
+                    "Refund driven price cuts are expected to reduce profit somewhat in the "
+                    "second quarter",
+                    "Tariff changes can raise the cost of goods",
+                    "Health care, liability, and utility costs are partly outside the "
+                    "company's control",
                 ],
-                "source_url": "https://investor.costco.com",
-                "source_label": "Costco Investor Relations · Q3 FY2026",
+                "source_url": (
+                    "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
+                ),
+                "source_label": "Costco Q1 FY2027 earnings release (SEC)",
             }
         ],
     },
@@ -701,9 +672,10 @@ QUALITATIVE_DATA = {
                     "distressed assets and market share) during downturns that hurt competitors",
                 ],
                 "watch": [
-                    "CEO succession is one of the most closely watched questions on Wall Street. "
-                    "Several internal executives hold senior roles that position them as "
-                    "possible successors, but Dimon has not committed to a firm retirement date",
+                    "CEO succession is one of the most closely watched questions on Wall "
+                    "Street. In June 2026 Doug Petno and Troy Rohrbaugh were named "
+                    "Co-Presidents as part of succession planning, but Dimon has not committed "
+                    "to a firm retirement date",
                     "A leadership change at a company this closely identified with one person "
                     "carries real transition risk, regardless of how strong the bench is",
                 ],
@@ -720,14 +692,66 @@ QUALITATIVE_DATA = {
                     "of net interest income and credit costs",
                 ],
                 "watch": [
-                    "Considerably shorter tenure than Dimon's, and has had less time in the seat "
-                    "relative to CFOs at some peer banks",
+                    "Will hand the chief financial officer job to Bregje de Best, finance "
+                    "chief of the Commercial and Investment Bank, after first quarter 2027 "
+                    "results are reported, and then become a Vice Chairman",
                 ],
             },
         ],
         # TODO(user): no earnings call summary yet. Update earnings summaries
         # manually, generate a new one in Claude at claude.ai and paste it
         # here in the same shape as the other tickers' `earnings` entries.
-        "earnings": [],
+        "earnings": [
+            {
+                "period": "Q3 2026",
+                "date": "October 2026",
+                "summary": (
+                    "Net income was $15.3 billion, up 6% from a year earlier, on "
+                    "managed revenue (a tax adjusted measure) of $50.9 billion, up 8%. "
+                    "Net interest income (what the bank earns on loans minus what it "
+                    "pays on deposits) rose 13%. Expenses rose 12%, mainly from pay and "
+                    "hiring. The bank set aside $2.7 billion for loan losses, down from "
+                    "$3.4 billion. It bought back fewer of its own shares."
+                ),
+                "key_quotes": [
+                    {
+                        "quote": (
+                            "The Firm reported another quarter of strong results, "
+                            "generating net income of $15.8 billion and an ROTCE of 21%, "
+                            "excluding discretionary investment securities losses "
+                            "totaling $498 million after tax."
+                        ),
+                        "speaker": "Jamie Dimon",
+                        "role": "Chairman and CEO",
+                    },
+                    {
+                        "quote": (
+                            "large fiscal deficits, sticky inflation, elevated asset "
+                            "prices, rising interest rates and geopolitical conditions "
+                            "continue to shift under the surface"
+                        ),
+                        "speaker": "Jamie Dimon",
+                        "role": "Chairman and CEO",
+                    },
+                ],
+                "guidance": {
+                    "revenue": "Net interest income about $106.2 billion for 2026",
+                    "growth": "No total revenue forecast given",
+                    "margin": (
+                        "No margin forecast. Adjusted expense about $108.6 billion for "
+                        "2026"
+                    ),
+                },
+                "risks_flagged": [
+                    "Large government deficits and persistent inflation",
+                    "High asset prices and rising interest rates",
+                    "Geopolitical conditions",
+                ],
+                "source_url": (
+                    "https://www.sec.gov/Archives/edgar/data/19617/000162828026065582/a3q26erfexhibit991narrative.htm"
+                ),
+                "source_label": "JPMorganChase Q3 2026 earnings release (SEC)",
+            },
+        ],
     },
 }
