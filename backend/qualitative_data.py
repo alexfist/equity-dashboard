@@ -9,7 +9,7 @@ QUALITATIVE_DATA = {
                 "treatment through its CFTR modulator drugs, Trikafta and the newer once-daily "
                 "Alyftrek (approved December 2024). The company says its CF medicines can "
                 "treat about 95% of people with CF in its core markets. Fiscal year 2025 "
-                "revenue reached $12.0 billion at a 33% net margin, In September 2026 Vertex "
+                "revenue reached $12.0 billion at a 33% net margin. In September 2026 Vertex "
                 "bought Crinetics Pharmaceuticals for about $10 billion, adding hormone "
                 "disease drugs. To help pay for it, the company borrowed $4.5 billion. It held "
                 "$9.8 billion in cash and investments on September 30, 2026, down from $12.3 "
