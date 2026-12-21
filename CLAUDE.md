@@ -11,6 +11,15 @@ COMPANIES:
 - AVGO (Broadcom, CIK 0001730168)
 - COST (Costco, CIK 0000909832)
 
+SOURCE OF TRUTH:
+- The values and text spelled out below were the initial seed. The current
+  DCF assumptions and comps live in backend/company_data.py, and the current
+  qualitative content lives in backend/qualitative_data.py. Do not revert
+  them to match this file.
+- Since the original spec: JPM was added, current price comes from Finnhub
+  (hardcoded values are only a fallback), and percentage sliders are 0-100%.
+- Scheduled research updates follow docs/update-agent.md.
+
 CHANGELOG:
 - The project is version-controlled on GitHub with a manual CHANGELOG.md
   at the repo root, in Keep a Changelog format.

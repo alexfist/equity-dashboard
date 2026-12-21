@@ -42,19 +42,45 @@ function Slider({
   );
 }
 
-function storageKey(ticker: string) {
-  return `dcf-inputs-${ticker}`;
+// Only values the user actually changed are saved, each with the default it was
+// changed from. If that default is later updated, the override is dropped so
+// the new research assumption shows through.
+type Overrides = Record<string, { value: number; base: number }>;
+
+// v2: the old "dcf-inputs-*" entries froze every default on first visit.
+const storageKey = (ticker: string) => `dcf-v2-${ticker}`;
+
+function flatten({ growthRates, ...rest }: DCFInputs): Record<string, number> {
+  return { ...rest, ...Object.fromEntries(growthRates.map((g, i) => [`growth${i}`, g])) };
 }
 
-function loadSaved(ticker: string): { inputs: DCFInputs; priceText: string } | null {
+function applyOverrides(defaults: DCFInputs, overrides: Overrides): DCFInputs {
+  const base = flatten(defaults);
+  const pick = (key: string) =>
+    overrides[key]?.base === base[key] ? overrides[key].value : base[key];
+  return {
+    growthRates: defaults.growthRates.map((_, i) => pick(`growth${i}`)),
+    ebitdaMargin: pick("ebitdaMargin"),
+    wacc: pick("wacc"),
+    terminalGrowth: pick("terminalGrowth"),
+    exitMultiple: pick("exitMultiple"),
+    terminalWeight: pick("terminalWeight"),
+  };
+}
+
+function loadOverrides(ticker: string): Overrides {
   try {
-    const raw = localStorage.getItem(storageKey(ticker));
-    if (!raw) return null;
-    const parsed = JSON.parse(raw);
-    if (!parsed || typeof parsed !== "object" || !parsed.inputs || !parsed.priceText) return null;
-    return parsed;
+    return JSON.parse(localStorage.getItem(storageKey(ticker)) ?? "{}") ?? {};
   } catch {
-    return null;
+    return {};
+  }
+}
+
+function saveOverrides(ticker: string, overrides: Overrides) {
+  try {
+    localStorage.setItem(storageKey(ticker), JSON.stringify(overrides));
+  } catch {
+    // Storage can be unavailable (private mode); sliders still work.
   }
 }
 
@@ -71,26 +97,33 @@ export function DCFModel({
   onIntrinsicValueChange?: (value: number) => void;
   onCurrentPriceChange?: (value: number) => void;
 }) {
-  const [inputs, setInputs] = useState<DCFInputs>(
-    () => loadSaved(ticker)?.inputs ?? defaultInputsFrom(assumptions)
+  // CompanyTab mounts this with `key={ticker}`, so state is fresh per company.
+  const defaults = defaultInputsFrom(assumptions);
+  const [overrides, setOverrides] = useState<Overrides>(() => loadOverrides(ticker));
+  const inputs = useMemo(
+    () => applyOverrides(defaultInputsFrom(assumptions), overrides),
+    [assumptions, overrides]
   );
-  // Raw text, not a number: an empty string is a valid in-progress state while
-  // typing, so the field never snaps back to "0" and blocks editing.
-  const [priceText, setPriceText] = useState<string>(
-    () => loadSaved(ticker)?.priceText ?? initialPrice.toFixed(2)
-  );
+  // A typed price is a what-if for this visit only; otherwise follow the quote.
+  // Raw text, so an empty field is a valid state while typing.
+  const [typedPrice, setTypedPrice] = useState<string | null>(null);
+  const priceText = typedPrice ?? initialPrice.toFixed(2);
 
-  // No reset-on-ticker-change effect here: CompanyTab mounts this component
-  // with `key={ticker}`, so switching companies fully remounts it and the
-  // lazy useState initializers above run fresh with the new ticker. A reset
-  // effect here would race the persist effect below (it would fire on the
-  // same render, before the reset's setState is applied, and re-persist the
-  // previous ticker's values under the new ticker's storage key).
+  const setInputs = (update: (prev: DCFInputs) => DCFInputs) => {
+    const before = flatten(inputs);
+    const next = { ...overrides };
+    for (const [key, value] of Object.entries(flatten(update(inputs)))) {
+      if (value !== before[key]) next[key] = { value, base: flatten(defaults)[key] };
+    }
+    setOverrides(next);
+    saveOverrides(ticker, next);
+  };
 
-  // Persist sliders and price per ticker so they survive a page reload.
-  useEffect(() => {
-    localStorage.setItem(storageKey(ticker), JSON.stringify({ inputs, priceText }));
-  }, [ticker, inputs, priceText]);
+  const resetToDefaults = () => {
+    setOverrides({});
+    saveOverrides(ticker, {});
+    setTypedPrice(null);
+  };
 
   const currentPrice = parseFloat(priceText) || 0;
 
@@ -128,6 +161,13 @@ export function DCFModel({
           <div className="text-xs font-semibold uppercase tracking-wide text-text-dim">
             Assumptions
           </div>
+          <button
+            type="button"
+            onClick={resetToDefaults}
+            className="text-xs text-accent-blue hover:underline"
+          >
+            Reset to defaults
+          </button>
           {inputs.growthRates.map((rate, i) => (
             <Slider
               key={i}
@@ -195,12 +235,12 @@ export function DCFModel({
                 const v = e.target.value;
                 // Allow only characters that can appear while typing a decimal number
                 if (v === "" || /^\d*\.?\d*$/.test(v)) {
-                  setPriceText(v);
+                  setTypedPrice(v);
                 }
               }}
               onBlur={() => {
                 if (priceText === "" || isNaN(parseFloat(priceText))) {
-                  setPriceText("0.00");
+                  setTypedPrice(null);
                 }
               }}
               className="w-full rounded border border-panel-border bg-bg px-3 py-1.5 text-sm text-text"

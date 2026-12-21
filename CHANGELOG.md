@@ -10,6 +10,16 @@ release cut.
 
 ## [Unreleased]
 
+### Added
+- Live current price from Finnhub (hardcoded value kept as fallback).
+- "Reset to defaults" button on the DCF model.
+- `docs/update-agent.md`: instructions for a scheduled research update agent.
+
+### Fixed
+- Saved DCF sliders froze every default and the price on first visit. Only
+  values the user changes are saved now, and they are dropped when the
+  underlying default is updated. Previously saved values are discarded.
+
 ### Changed
 - Backend hosting moved from Railway (service no longer exists) to Render:
   added `render.yaml` Blueprint (explicit start command, health check,

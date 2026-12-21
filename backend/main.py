@@ -41,7 +41,9 @@ def _validate_ticker(ticker: str) -> str:
 @app.get("/api/company/{ticker}")
 def get_company(ticker: str):
     ticker = _validate_ticker(ticker)
-    return company_data.COMPANY_INFO[ticker]
+    info = dict(company_data.COMPANY_INFO[ticker])
+    info["current_price"] = finnhub_client.get_quote(ticker) or info["current_price"]
+    return info
 
 
 @app.get("/api/financials/{ticker}")
