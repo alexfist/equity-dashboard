@@ -67,7 +67,7 @@ DCF_ASSUMPTIONS = {
     },
     "AVGO": {
         "base_revenue": 106.5,
-        "growth_rates": [20, 18, 14, 12, 8],
+        "growth_rates": [18, 14, 12, 8, 8],
         "ebitda_margin": 67,
         "da": 8.8,
         "capex": 2.0,
@@ -82,7 +82,7 @@ DCF_ASSUMPTIONS = {
     },
     "COST": {
         "base_revenue": 303.2,
-        "growth_rates": [9, 7, 7, 6, 6],
+        "growth_rates": [7, 7, 6, 6, 6],
         "ebitda_margin": 4.7,
         "da": 2.7,
         "capex": 6.4,
