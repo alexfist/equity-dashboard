@@ -10,6 +10,14 @@ release cut.
 
 ## [Unreleased]
 
+### Changed
+- Research update (December 2026): latest earnings, business summaries, risks
+  and leadership for VRTX, AVGO, COST and JPM, taken from SEC filings.
+- DCF defaults for VRTX, AVGO and COST: WACC up 0.5 points for higher Treasury
+  yields, new cash and debt balances, and latest revenue and margin figures
+  (AVGO and COST now start from fiscal 2026, with growth rates moved up one
+  year to match).
+
 ### Added
 - Live current price from Finnhub (hardcoded value kept as fallback).
 - "Reset to defaults" button on the DCF model.
