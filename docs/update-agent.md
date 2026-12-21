@@ -28,6 +28,12 @@ Do not edit code, the fallback `current_price`, or JPM's DCF assumptions
 | Terminal growth | 0.25 points |
 | Exit multiple | 2x |
 
+When a new 10-K is filed, set `base_revenue` to that year's revenue and move
+the growth rates up one year: drop the first and repeat the last as the new
+year 5. The limits above then apply to the shifted list. Other starting values
+(cash, debt, shares, D&A, CapEx) follow the latest filing and have no limit,
+but each needs a source.
+
 If the evidence suggests a bigger move, do not apply it. Describe it in the PR.
 Change nothing without a specific reason. "No change" is a good result.
 
@@ -35,8 +41,14 @@ Change nothing without a specific reason. "No change" is a good result.
 - For every changed number, give old value, new value, reason and filing URL
   in the PR description.
 - Change WACC only when rates or the company's debt cost or risk have moved.
-  Name the rate source (for example the 10-year Treasury yield) and show the
-  arithmetic.
+  For rates, use only the 10 Yr column of the daily par yield curve CSV on
+  `home.treasury.gov`. Compare with the yield on the date WACC last changed
+  (the initial values date from 13 July 2026, when it was 4.62%). Move WACC in
+  steps of 0.5, only if the yield moved at least 0.25, and state both dates and
+  yields. If Treasury cannot be reached, leave WACC unchanged.
+- In the PR, show each rating old and new against the live price from
+  `https://equity-dashboard-api-jnbx.onrender.com/api/company/{ticker}`. If it
+  cannot be reached, say the ratings use fallback prices and may be wrong.
 - Quotes must be copied word for word from a page you fetched. Otherwise leave
   `key_quotes` empty. Never write a quote from memory.
 - Public sentiment never changes a DCF input. You may mention it in the PR.
@@ -46,6 +58,8 @@ Change nothing without a specific reason. "No change" is a good result.
 Plain language for retail investors. No dashes as sentence punctuation.
 
 ## 6. Check before opening the PR
+Reread every paragraph you edited for broken or unfinished sentences.
+
 ```sh
 cd backend && pip install -r requirements.txt && python -c "
 import company_data, qualitative_data as q
